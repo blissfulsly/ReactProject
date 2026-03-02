@@ -1,0 +1,106 @@
+.App {
+  text-align: center;
+}
+.Appsec{
+  text-align: left;
+}
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.navbar-brand {
+      background-color: rgb(255, 196, 0);
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      padding-left: 20px;
+      padding-right: 20px;
+      font-style: italic;
+      font-weight: bold;
+    }
+    .bdy{
+      background-image: url(download.jpeg);
+
+    }
+
+.abc{
+  padding-top: 70px;
+  padding-bottom: 30px;
+  color:#333;
+  font-weight: bold;
+  font-size: 50px;
+}
+.navbar-nav{
+  padding-left: 650px;
+}
+.container-fluid{
+  padding-right: 150px;
+  padding-left:150px ;
+}
+.input-group{
+  padding-right: 470px;
+  padding-left: 470px;
+}
+.def{
+  padding-top: 10px;
+}
+.pic{
+  width: 25px;
+  height: 25px;
+}
+.d-grid{
+  padding-left: 85px;
+  padding-right: 85px;
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+.hi{
+  text-align: left;
+  padding-left: 150px;
+  font-weight: bold;
+  font-size: 3rem;
+  padding-top: 10px;
+}
+.lin{
+width: 80px; 
+background-color: yellow;
+height:2px;
+}
+.eee{
+  padding-left: 150px;
+}
+.dee{
+  width: 100px;
+  height: 80px;
+}
